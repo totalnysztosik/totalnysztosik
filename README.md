@@ -1,4 +1,4 @@
-Let me not to the marriage of true minds 
-Admit impediments. Love is not love 
-Which alters when it alteration finds, 
-Or bends with the remover to remove.
+*Let me not to the marriage of true minds\ 
+Admit impediments. Love is not love \
+Which alters when it alteration finds,\ 
+Or bends with the remover to remove.*
